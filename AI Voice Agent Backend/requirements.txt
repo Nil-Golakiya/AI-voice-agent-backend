@@ -1,11 +1,10 @@
-# Backend API Dependencies
 fastapi
 uvicorn[standard]
 python-multipart
+streamlit
 faster-whisper
 google-genai
 numpy
 soundfile
 pydub
 python-dotenv
-gunicorn
