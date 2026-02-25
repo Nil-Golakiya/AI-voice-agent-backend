@@ -1,0 +1,11 @@
+# Backend API Dependencies
+fastapi
+uvicorn[standard]
+python-multipart
+faster-whisper
+google-genai
+numpy
+soundfile
+pydub
+python-dotenv
+gunicorn
